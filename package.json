@@ -1,0 +1,21 @@
+{
+  "name": "faultline",
+  "version": "1.0.0",
+  "description": "Full-stack chaos proxy for testing payment idempotency, concurrency races, and UI freezes",
+  "private": true,
+  "bin": {
+    "faultline": "./cli.js"
+  },
+  "scripts": {
+    "test": "node --no-warnings test.js",
+    "test:race": "node --no-warnings test-concurrency.js",
+    "test:e2e": "node --no-warnings test-e2e.js",
+    "test:all": "node --no-warnings test.js && node --no-warnings test-concurrency.js && node --no-warnings test-e2e.js",
+    "demo": "node --no-warnings cli.js --demo",
+    "shop": "node --no-warnings shop.js",
+    "proxy": "node --no-warnings cli.js"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.59.1"
+  }
+}

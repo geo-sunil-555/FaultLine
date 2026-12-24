@@ -1,0 +1,4 @@
+node_modules/
+faultline.db
+faultline.db-shm
+faultline.db-wal
